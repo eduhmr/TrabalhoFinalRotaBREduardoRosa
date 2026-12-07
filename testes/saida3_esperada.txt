@@ -1,0 +1,22 @@
+> REGIOES
+0 regioes
+> REGIOES
+3 regioes
+Regiao 1: Caruaru Olinda Recife
+Regiao 2: Joao_Pessoa Natal
+Regiao 3: Maceio
+> VIZINHOS Recife
+Caruaru 130
+Olinda 10
+> ROTA Olinda Caruaru
+Olinda -> Recife -> Caruaru (140 km)
+> REGIOES
+2 regioes
+Regiao 1: Caruaru Joao_Pessoa Natal Olinda Recife
+Regiao 2: Maceio
+> ROTA Olinda Natal
+Olinda -> Recife -> Joao_Pessoa -> Natal (310 km)
+> ALCANCE Natal
+Caruaru Joao_Pessoa Olinda Recife
+> ALCANCE Maceio
+

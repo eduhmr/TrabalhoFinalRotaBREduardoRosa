@@ -1,0 +1,28 @@
+CIDADE Belo_Horizonte
+CIDADE Ouro_Preto
+CIDADE Mariana
+CIDADE Itabira
+CIDADE Ipatinga
+CIDADE Vitoria
+CIDADE Brasilia
+ESTRADA Belo_Horizonte Ouro_Preto 100
+ESTRADA Ouro_Preto Mariana 12
+ESTRADA Belo_Horizonte Itabira 110
+ESTRADA Itabira Ipatinga 100
+ESTRADA Mariana Ipatinga 250
+ESTRADA Ipatinga Vitoria 300
+ESTRADA Belo_Horizonte Vitoria 600
+CIDADE Mariana
+ESTRADA Belo_Horizonte Curitiba 400
+HASH Mariana
+HASH Curitiba
+VIZINHOS Belo_Horizonte
+VIZINHOS Brasilia
+ROTA Mariana Vitoria
+ROTA Belo_Horizonte Belo_Horizonte
+ROTA Vitoria Brasilia
+ROTA Curitiba Vitoria
+ALCANCE Brasilia
+ALCANCE Vitoria
+REGIOES
+FIM

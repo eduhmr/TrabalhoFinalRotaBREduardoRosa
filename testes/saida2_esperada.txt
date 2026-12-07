@@ -1,0 +1,27 @@
+ERRO: cidade Mariana ja cadastrada
+ERRO: cidade Curitiba nao encontrada
+> HASH Mariana
+Mariana -> posicao 24
+> HASH Curitiba
+ERRO: cidade Curitiba nao encontrada
+> VIZINHOS Belo_Horizonte
+Itabira 110
+Ouro_Preto 100
+Vitoria 600
+> VIZINHOS Brasilia
+> ROTA Mariana Vitoria
+Mariana -> Ipatinga -> Vitoria (550 km)
+> ROTA Belo_Horizonte Belo_Horizonte
+Belo_Horizonte (0 km)
+> ROTA Vitoria Brasilia
+SEM ROTA
+> ROTA Curitiba Vitoria
+ERRO: cidade Curitiba nao encontrada
+> ALCANCE Brasilia
+
+> ALCANCE Vitoria
+Belo_Horizonte Ipatinga Itabira Mariana Ouro_Preto
+> REGIOES
+2 regioes
+Regiao 1: Belo_Horizonte Ipatinga Itabira Mariana Ouro_Preto Vitoria
+Regiao 2: Brasilia

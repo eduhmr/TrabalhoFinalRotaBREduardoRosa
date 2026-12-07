@@ -1,0 +1,21 @@
+REGIOES
+CIDADE Recife
+CIDADE Olinda
+CIDADE Caruaru
+CIDADE Natal
+CIDADE Joao_Pessoa
+CIDADE Maceio
+ESTRADA Recife Olinda 7
+ESTRADA Recife Caruaru 130
+ESTRADA Natal Joao_Pessoa 180
+ESTRADA Recife Olinda 10
+REGIOES
+VIZINHOS Recife
+ROTA Olinda Caruaru
+ESTRADA Recife Joao_Pessoa 120
+REGIOES
+ROTA Olinda Natal
+ALCANCE Natal
+ALCANCE Maceio
+FIM
+REGIOES

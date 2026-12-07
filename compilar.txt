@@ -1,0 +1,14 @@
+COMPILAR
+  gcc -Wall -o rotabr main.c grafo.c hash.c fila.c
+
+EXECUTAR COM UM ARQUIVO DE ENTRADA
+    Get-Content testes\entrada1.txt | .\rotabr.exe
+    ou para salvar a saída em um arquivo:
+    Get-Content testes\entrada1.txt | .\rotabr.exe > saida.txt
+
+SALVAR A SAIDA EM ARQUIVO
+    ./rotabr < testes/entrada1.txt > saida1.txt
+
+EXECUTAR DIGITANDO OS COMANDOS
+    ./rotabr
+    (digite um comando por linha e termine com FIM)
